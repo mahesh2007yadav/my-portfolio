@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahesh Sir | AI & Data Science Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;700&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --glow-color: #00aaff;
+        }
+
+        /* Applying the futuristic theme */
+        body {
+            font-family: 'Roboto Mono', monospace;
+            background-color: #0a0a1a;
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+
+        /* Scanline effect for a retro-futuristic feel */
+        body::after {
+            content: " ";
+            display: block;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(0deg, transparent 50%, rgba(0, 0, 0, 0.2) 50%);
+            background-size: 100% 4px;
+            opacity: 0.3;
+            pointer-events: none;
+            z-index: 100;
+        }
+        
+        /* Glassmorphism card style */
+        .glass-card {
+            background: rgba(20, 20, 40, 0.6);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1rem;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        /* Glowing text and elements */
+        .text-glow {
+            text-shadow: 0 0 8px var(--glow-color), 0 0 20px var(--glow-color);
+        }
+
+        /* Neon border effect */
+        .neon-border {
+            border: 2px solid var(--glow-color);
+            box-shadow: 0 0 10px var(--glow-color), inset 0 0 10px var(--glow-color);
+            transition: all 0.3s ease-in-out;
+        }
+        .neon-border:hover {
+            box-shadow: 0 0 20px var(--glow-color), inset 0 0 20px var(--glow-color);
+        }
+
+        /* Terminal typing effect */
+        .typing-cursor::after {
+            content: '_';
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        /* Custom scrollbar for a more integrated look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--glow-color);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0077cc;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Header Section -->
+    <header class="flex justify-between items-center glass-card p-4 mb-8">
+        <h1 class="text-xl md:text-2xl font-bold text-glow">MAHESH YADAV</h1>
+        <nav class="hidden md:flex space-x-6">
+            <a href="#about" class="hover:text-glow transition-all duration-300">About</a>
+            <a href="#skills" class="hover:text-glow transition-all duration-300">Skills</a>
+            <a href="#projects" class="hover:text-glow transition-all duration-300">Projects</a>
+            <a href="#contact" class="hover:text-glow transition-all duration-300">Contact</a>
+        </nav>
+        <button id="mobile-menu-btn" class="md:hidden z-50">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed top-0 left-0 w-full h-full glass-card flex-col items-center justify-center space-y-8 text-2xl z-40 hidden">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-[70vh] flex items-center justify-center text-center">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-2xl md:text-4xl lg:text-5xl font-black text-glow mb-4" style="font-family: 'Inter', sans-serif;">MAHESH YADAV</h2>
+                <p id="typewriter" class="text-lg md:text-2xl text-gray-300 typing-cursor"></p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="https://drive.google.com/file/d/1j9-HCnGFDMNPECAqZg1He3QWBnYk7zEW/view?usp=sharing" target="_blank" class="px-6 py-3 neon-border rounded-lg transition-all duration-300">Resume</a>
+                    <a href="https://www.linkedin.com/in/mahesh-yadav-36270233a/" target="_blank" class="px-6 py-3 bg-[var(--glow-color)] text-black rounded-lg font-bold hover:bg-opacity-80 transition-all duration-300">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20">
+            <h3 class="text-3xl font-bold text-center mb-12 text-glow">ABOUT-ME.EXE</h3>
+            <div class="glass-card p-8 md:p-12 max-w-4xl mx-auto md:flex md:items-center md:gap-12">
+                <div class="flex-shrink-0 mb-8 md:mb-0">
+                    <img 
+                    src="https://i.postimg.cc/T1JzSv3z/Gemini-Generated-Image-9hgia69hgia69hgi.png" 
+                        alt="Mahesh Yadav" 
+                        class="w-48 h-48 rounded-full object-cover mx-auto neon-border border-4"
+                        onerror="this.alt='Image failed to load. Please check the src link or network connection.'; this.style.border='2px dashed red';"
+                    >
+                </div>
+                <div>
+                    <p class="text-lg leading-relaxed">
+                        Hello! I'm Mahesh, a first-year AI & Data Science student with a deep passion for machine learning and computational logic. I thrive on deconstructing complex problems and building intelligent systems from the ground up. My journey is just beginning, but I'm dedicated to exploring the frontiers of AI, from natural language processing to computer vision. This portfolio is a log of my ongoing mission to translate theoretical knowledge into tangible, impactful projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20">
+            <h3 class="text-3xl font-bold text-center mb-12 text-glow">LOADING_SKILLSET_MATRIX</h3>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+                <div class="glass-card p-6 text-center">
+                    <p class="text-2xl mb-2">🐍</p>
+                    <h4 class="font-bold">Python</h4>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <p class="text-2xl mb-2">🧠</p>
+                    <h4 class="font-bold">HTML</h4>
+                </div>
+                 <div class="glass-card p-6 text-center">
+                    <p class="text-2xl mb-2">📊</p>
+                    <h4 class="font-bold">CSS</h4>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <p class="text-2xl mb-2">📈</p>
+                    <h4 class="font-bold">Pandas & NumPy</h4>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <p class="text-2xl mb-2">🤖</p>
+                    <h4 class="font-bold">PyTorch</h4>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <p class="text-2xl mb-2">💾</p>
+                    <h4 class="font-bold">C/C++</h4>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <p class="text-2xl mb-2">☁️</p>
+                    <h4 class="font-bold">Cloud Basics(FIREBASE)</h4>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <p class="text-2xl mb-2">🔧</p>
+                    <h4 class="font-bold">Git & GitHub</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20">
+            <h3 class="text-3xl font-bold text-center mb-12 text-glow">PROJECT AREA-404</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                <!-- Project Card 1 -->
+                <div class="glass-card overflow-hidden group">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2 text-[var(--glow-color)]">3D Ganesha</h4>
+                        <p class="text-lg mb-4">Darshan in 3d style!</p>
+                        <p class="text-gray-400 mb-4">A 3D darshan of our Lord Ganesha with many interactive features.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">Python</span>
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">HTML</span>
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">CSS</span>
+                        </div>
+                        <a href="https://shree-ganesha.vercel.app/" class="mt-6 inline-block neon-border px-4 py-2 rounded-md">View NOW</a>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="glass-card overflow-hidden group">
+                     <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2 text-[var(--glow-color)]">Mind Relaxing Application</h4>
+                        <p class="text-lg mb-4">Relax and AI suggestions</p>
+                        <p class="text-gray-400 mb-4">A health sensitive application providing relaxation techniques and AI-driven suggestions,based on user's personalised information</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">HTML</span>
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">CSS</span>
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">JAVASCRIPT</span>
+                        </div>
+                        <a href="https://mindbloom-project-1.vercel.app/" class="mt-6 inline-block neon-border px-4 py-2 rounded-md">View NOW</a>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                 <div class="glass-card overflow-hidden group">
+                     <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2 text-[var(--glow-color)]">AI STORAGE APPLICATION</h4>
+                        <p class="text-lg mb-4">DATA STORAGE & SECURITY</p>
+                        <p class="text-gray-400 mb-4">An prototype of Infinite Storage Solutions leveraging AI for data management and security,which will be helpful in various industries.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">Python</span>
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">HTML</span>
+                            <span class="bg-gray-700 text-xs px-2 py-1 rounded">FIREBASE</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1C7TDnZpCgr8SpAuA3rZwlGU6g9GTKxs0/view?usp=sharing" class="mt-6 inline-block neon-border px-4 py-2 rounded-md">View NOW</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 text-center">
+            <h3 class="text-3xl font-bold mb-4 text-glow">ESTABLISH_CONNECTION</h3>
+            <p class="max-w-xl mx-auto mb-8 text-gray-300">
+                I'm currently seeking new opportunities and collaborations. My email is always open, whether you have a question or just want to connect.
+            </p>
+            <a href="mailto:your-email@example.com" class="text-2xl font-bold text-[var(--glow-color)] hover:underline">
+                mmahesh.yadav2030@gmail.com
+            </a>
+        </section>
+    </main>
+
+    <footer class="text-center py-8 text-gray-500 border-t border-gray-800">
+        <p>Mahesh Yadav | All rights reserved © 2025</p>
+        <p></p>
+    </footer>
+
+    <script>
+        // Typing effect script
+        const typewriterElement = document.getElementById('typewriter');
+        const phrases = [
+            "AI & Data Science Student.",
+            "Machine Learning Enthusiast.",
+            "Building the future, one model at a time.",
+            "Problem Solver & Lifelong Learner."
+        ];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+            if (isDeleting) {
+                typewriterElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                setTimeout(() => isDeleting = true, 2000);
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+            }
+
+            const typingSpeed = isDeleting ? 50 : 150;
+            setTimeout(type, typingSpeed);
+        }
+
+        document.addEventListener('DOMContentLoaded', type);
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+        });
+        
+        // Close menu when a link is clicked
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
